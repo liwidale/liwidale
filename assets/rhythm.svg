@@ -25,7 +25,7 @@
 <text class="l" x="40" y="58">WEEKLY RHYTHM</text>
 <rect class="rise" style="animation-delay:0ms" x="40" y="96" width="8" height="140" rx="4" fill="#A87855" filter="url(#glow)"/>
 <text class="l" x="44" y="276" text-anchor="middle" style="fill:#FFFFFF">M</text>
-<rect class="rise" style="animation-delay:30ms" x="80" y="156.45454545454544" width="8" height="79.54545454545455" rx="4" fill="#363636"/>
+<rect class="rise" style="animation-delay:30ms" x="80" y="153.27272727272725" width="8" height="82.72727272727273" rx="4" fill="#363636"/>
 <text class="l" x="84" y="276" text-anchor="middle">T</text>
 <rect class="rise" style="animation-delay:60ms" x="120" y="207.36363636363637" width="8" height="28.636363636363637" rx="4" fill="#363636"/>
 <text class="l" x="124" y="276" text-anchor="middle">W</text>
