@@ -29,7 +29,7 @@
 <text class="l" x="84" y="276" text-anchor="middle">T</text>
 <rect class="rise" style="animation-delay:60ms" x="120" y="207.36363636363637" width="8" height="28.636363636363637" rx="4" fill="#363636"/>
 <text class="l" x="124" y="276" text-anchor="middle">W</text>
-<rect class="rise" style="animation-delay:90ms" x="160" y="226.45454545454547" width="8" height="9.545454545454545" rx="4" fill="#363636"/>
+<rect class="rise" style="animation-delay:90ms" x="160" y="223.27272727272728" width="8" height="12.727272727272727" rx="4" fill="#363636"/>
 <text class="l" x="164" y="276" text-anchor="middle">T</text>
 <rect class="rise" style="animation-delay:120ms" x="200" y="220.0909090909091" width="8" height="15.909090909090908" rx="4" fill="#363636"/>
 <text class="l" x="204" y="276" text-anchor="middle">F</text>
